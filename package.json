@@ -1,7 +1,7 @@
 ﻿{
   "name": "com.cupkekgames.navigation",
   "displayName": "CupkekGames Navigation",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "author": {
     "name": "CupkekGames",
     "url": "https://www.docs.cupkek.games"
@@ -14,7 +14,7 @@
     "CupkekGames"
   ],
   "dependencies": {
-    "com.cupkekgames.animations": "0.4.0",
+    "com.cupkekgames.animations": "0.5.0",
     "com.cupkekgames.timesystem": "0.5.0"
   }
 }
